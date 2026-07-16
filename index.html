@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Tuition Fee Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="header">
+
+<h1>📚 Tuition Fee Tracker</h1>
+
+<p>Student • Fees • Reminder Management</p>
+
+</div>
+
+
+
+<div class="dashboard">
+
+
+<div class="box">
+
+<h3>👨‍🎓 Students</h3>
+
+<h2 id="totalStudents">0</h2>
+
+</div>
+
+
+<div class="box paid-box">
+
+<h3>✅ Paid</h3>
+
+<h2>₹0</h2>
+
+</div>
+
+
+
+<div class="box pending-box">
+
+<h3>⏳ Pending</h3>
+
+<h2>₹0</h2>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="form-card">
+
+
+<h2>➕ Add Student</h2>
+
+
+<input id="studentName" placeholder="Student Name">
+
+
+<input type="text" id="studentClass" placeholder="Class (Example: 5th)" >
+
+
+<input type="text" id="schoolName" placeholder="School Name">
+
+
+<input type="date" id="joiningDate">
+
+
+<input type="number" id="monthlyFee" placeholder="Monthly Fee">
+
+
+
+<button onclick="addStudent()">
+
+Add Student
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="list-card">
+
+
+<h2>👨‍🎓 Student List</h2>
+
+
+<div id="studentList"></div>
+
+
+</div>
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+
+</html>
